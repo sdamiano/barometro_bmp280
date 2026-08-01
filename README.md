@@ -101,5 +101,5 @@ Asegúrate de instalar las siguientes librerías desde el **Gestor de Librerías
 // Reemplaza 59.0 con la altitud real de tu ubicación (en metros msnm)
 const float ALTITUD_METROS = 59.0;
 
-// Reemplaza -1.73 con el offset de tu sensor respecto a un barómetro patrón de referencia
-const float OFFSET_HPA     = -1.73;
+// Reemplaza -1.0 con el offset de tu sensor respecto a un barómetro patrón de referencia
+const float OFFSET_HPA     = -1.0;
