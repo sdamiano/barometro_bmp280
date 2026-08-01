@@ -6,8 +6,8 @@
 LiquidCrystal lcd(8, 9, 4, 5, 6, 7);
 Adafruit_BMP280 bmp;
 
-const float ALTITUD_METROS = 59.0;
-const float OFFSET_HPA     = -1.73; #Ajuste necesario con barómetro patrón
+const float ALTITUD_METROS = 59.0; //Ajuste necesario de la altura del barómetro sobre el nivel del mar
+const float OFFSET_HPA     = -1.73; //Ajuste necesario con barómetro patrón
 
 void setup() {
   Serial.begin(9600);
