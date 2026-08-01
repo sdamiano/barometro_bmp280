@@ -1,9 +1,9 @@
-# barometro_bmp280
+# Barómetro BMP280 con tendencia bárica
 Barómetro con sensor BMP280 y LCD, con persistencia eeprom con Arduino Uno
 
 Este proyecto implementa una **estación de medición barométrica** utilizando un microcontrolador Arduino Uno, un sensor **BMP280** y una pantalla **LCD 16x2**.
 
-El sistema calcula y muestra tanto la **presión atmosférica absoluta** de la ubicación actual como la **presión equivalente al nivel del mar**, permitiendo realizar seguimiento de variaciones meteorológicas locales.
+El sistema calcula y muestra tanto la **presión atmosférica absoluta** de la ubicación actual como la **presión equivalente al nivel del mar**, permitiendo realizar seguimiento de variaciones meteorológicas locales con tendencia bárica (trihoraria).
 
 ---
 
